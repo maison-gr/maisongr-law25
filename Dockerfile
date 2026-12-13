@@ -14,7 +14,7 @@ FROM node:26-alpine@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6
 LABEL org.opencontainers.image.title="maisongr-law25" \
       org.opencontainers.image.description="A Québec Law 25 privacy impact assessment (EFVP), checked against the code's schema." \
       org.opencontainers.image.source="https://github.com/maison-gr/maisongr-law25" \
-      org.opencontainers.image.vendor="Maison GR Inc." \
+      org.opencontainers.image.vendor="Maison GR" \
       org.opencontainers.image.licenses="MIT"
 WORKDIR /app
 COPY --from=build /src/dist ./dist

@@ -1,6 +1,6 @@
 name: maisongr-law25
 description: Check a Québec Law 25 privacy impact assessment (EFVP) against the code's schema, in every pull request.
-author: Maison GR Inc.
+author: Maison GR
 branding:
   icon: shield
   color: blue

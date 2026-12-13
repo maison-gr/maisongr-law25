@@ -238,4 +238,4 @@ Du logiciel libre de [Maison GR](https://www.maisongr.com), un studio de logicie
 
 ## Licence
 
-MIT, © Maison GR Inc. Ni affilié à la Commission d’accès à l’information ni approuvé par elle.
+MIT, © Maison GR. Ni affilié à la Commission d’accès à l’information ni approuvé par elle.
