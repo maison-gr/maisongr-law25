@@ -236,4 +236,4 @@ Open source from [Maison GR](https://www.maisongr.com), a software studio in Qu�
 
 ## License
 
-MIT, © Maison GR Inc. Not affiliated with or endorsed by the Commission d'accès à l'information.
+MIT, © Maison GR. Not affiliated with or endorsed by the Commission d'accès à l'information.
