@@ -172,7 +172,7 @@ Ou, sans script à écrire :
 
 ```yaml
 - uses: actions/checkout@v5
-- uses: maison-gr/maisongr-law25@v1.0.3
+- uses: maison-gr/maisongr-law25@v1.0.4
   # with: { working-directory: apps/api, schema: db/schema.ts, stack: drizzle, command: build }
 ```
 
@@ -183,7 +183,7 @@ L’action lance la version npm de son étiquette (`version` pour en choisir une
 ```yaml
 repos:
   - repo: https://github.com/maison-gr/maisongr-law25
-    rev: v1.0.3
+    rev: v1.0.4
     hooks:
       - id: maisongr-law25
 ```

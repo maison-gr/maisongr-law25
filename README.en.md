@@ -170,7 +170,7 @@ Or, with no script to write:
 
 ```yaml
 - uses: actions/checkout@v5
-- uses: maison-gr/maisongr-law25@v1.0.3
+- uses: maison-gr/maisongr-law25@v1.0.4
   # with: { working-directory: apps/api, schema: db/schema.ts, stack: drizzle, command: build }
 ```
 
@@ -181,7 +181,7 @@ The action runs the npm version it was tagged with (`version` to choose another)
 ```yaml
 repos:
   - repo: https://github.com/maison-gr/maisongr-law25
-    rev: v1.0.3
+    rev: v1.0.4
     hooks:
       - id: maisongr-law25
 ```
