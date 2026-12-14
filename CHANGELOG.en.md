@@ -6,6 +6,12 @@ All notable changes to `maisongr-law25`. The format follows [Keep a Changelog](h
 
 ## [Unreleased]
 
+## [1.0.4] - 2026-12-13
+
+### Changed
+
+- The copyright holder and author are named "Maison GR", without "Inc.", until the company is incorporated.
+
 ## [1.0.3] - 2026-11-26
 
 ### Added
